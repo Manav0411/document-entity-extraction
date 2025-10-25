@@ -1,0 +1,25 @@
+# Data files
+*.pdf
+PDF for Python LLM (1).txt
+
+# Assignment files
+Assignment 1 AI.txt
+Assignment 1 AI.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
